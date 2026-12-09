@@ -1,139 +1,206 @@
 body {
-    font-family: "Outfit",system-ui,sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
     background-color: #1f1c1d;
 }
 
 h1{
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
     text-align: center;
     color:white;
 }
 
-footer {
-    font-family: "Outfit",system-ui,sans-serif;
-    text-align: center;
-    padding: 2px;
-    border-radius:8px;
-    background-color:#353032;
+h2 {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+    text-align: left;
+    font-size: 30px;
     color: white;
+    margin: 2rem;
 }
+
+footer {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+    text-align: center;
+    font-weight: 500;
+    border-radius: 20px;
+    background-color:#1f1c1d;
+    color: white;
+    border-top: 1px solid #4e4749;
+    margin-top: 3rem;
+    padding: 2rem 1rem;
+}
+
+/* ------------------- */
+/* 1: Hero Section */
 #hero {
-    
     background-color: #353032;
     color: white;
     text-align:center;
     font-weight: bolder;
-    font-style: italic;
     padding: 10px;
     border-radius: 20px;
+    margin: 2rem auto;
+    max-width: 70rem;
+    box-sizing: border-box;
 }
 
 #hero img {
     width:150px;
     height: 150px;
-    border: 1px solid white;
-    border-radius: 50%;
-    background-color: white;
-    object-fit: cover;
+    
 }
 
-#hobbies{
-    display: flex; 
-    flex-direction: column;
-    align-items: center;
-    font-family: sans-serif;
+#hero p{
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+    font-weight: 300;
+    font-size: 15px;
     color: white;
     text-align: center;
-    font-weight: 600;
-    font-size: 50px;
-    margin-bottom: 1rem;
 }
 
-.flex-container {
+/* ------------------- */
+/* 2: About Me Section */
+.about-row{
     display: flex;
     flex-direction: column;
-    align-items: center;
-    max-width: 40rem;
-    padding: 0 1rem;
-    font-family: sans-serif;
-    color:white;
-}
-
-#hobbies ul {
-    margin: 0;
-}
-
-h2 {
-    font-family: "Outfit",system-ui,sans-serif;
-    text-align: center;
-    font-size: 30px;
-    color: white;
-    margin: 0.5rem0;
-}
-
-#bio {
-    font-family: sans-serif;
-    font-weight: 300;
+    gap: 1.5rem;
+    margin: 2rem auto;
+    max-width: 70rem;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+    font-weight: 200;
     font-size: 25px;
     color: white;
     text-align: left;
+    box-sizing: border-box;
 }
 
-img {
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
+
+.about-row > section{
+    flex: 1;
+    padding: 1rem;
+    border-radius: 20px;
+    background-color: #353032;
+    margin: 0;
+    padding: 2.5rem;
+
 }
 
-#hobbies {
-    font-family: sans-serif;
-    font-weight: 300;
-    font-size: 25px;
-    color: white;
+.about-row ul{
+    margin: 0;
+    padding-left: 1.25rem;
 }
 
+.about-row li{
+    line-height: 1.6;
+    margin-bottom: 1rem;
+    padding-left: 0.4rem;
+}
+
+.about-row li:last-child{
+    margin-bottom: 0;
+}
+
+.flex-container {
+    max-width: none;
+}
+/* ------------------- */
+/* Images */
 #images {
-    border: 2px solid rgb(255, 255, 255);
-    margin-bottom: 2rem;
+    border-radius: 20px;
+    margin: 2rem auto;
+    max-width: 70rem;
+    background-color: #353032;
 }
 
 #images figure {
-    text-align: center;
-    font-size: 15px;
-    color: white;
-    font-family: sans-serif;
-    font-weight: 600;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    display: block;
+    margin: 1rem;
+    border-radius: 16px;
+    overflow:hidden;
+    background-color: #403A3C;
+    
+}
+
+#images figure:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.35);
 }
 
 #images img {
+    display: block;
+    width: 100%;
+    margin: 0;
+    object-fit: cover;
     max-width:100%;
+    transition: transform 0.4s ease;
 }
+
+#images figcaption{
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+    display: block;
+    margin: 0;
+    padding: 18px 20px;
+    font-size: 18px;
+    font-weight: 500;
+    color: white;
+    text-align: left;
+}
+/* ------------------- */
+/* Lit */
 #lit {
-    border: 2px solid white;
-}
-
-#lit div {
-    padding: 2rem;
-    max-width: 40rem;
-    margin: 0 auto;
-}
-
-#lit h2 {
-    font-family:"Outfit",system-ui,sans-serif; 
-    font-size: 30px;
+    border-radius: 20px;
+    background-color: #353032;
+    max-width: 70rem;
+    margin: 2rem auto;
+    padding: 2.5rem;
+    box-sizing: border-box;
     color: white;
 }
 
+#lit div {
+    padding: 0;
+    max-width: none;
+    margin: 0;
+}
+
+#lit .meta{
+    margin: 0.5rem 0 2rem;
+    font-size: 15px;
+    color: #B8aeb0;
+}
+
+#lit h2 {
+    margin: 0;
+    font-size: 30px;
+}
+
 #lit div p{
-    font-size: 25px;
+    margin: 0 0 1.25rem;
+    font-size: 18px;
     font-weight: 300;
+    line-height: 1.7;
+    break-inside: avoid;
+}
+/* ------------------- */
+/* Video */
+#video{
+    max-width: 70rem;
+    margin: 2rem auto;
+    padding: 2.5rem;
+    box-sizing: border-box;
+    background-color: #353032;
+    border-radius: 20px;
+    color: white;
 }
 
 #video figure{
-    display: block; 
-    max-width: 50rem;
-    margin: 0 auto 2rem auto;
-    padding: 0 1rem;
-    aspect-ratio: auto;
+    display: block;
+    margin: 0;
+    padding: 0;
+}
+
+#video h2{
+    margin: 0 0 2rem;
 }
 
 #video iframe{
@@ -141,17 +208,21 @@ img {
     width: 100%;
     height: auto;
     aspect-ratio: 16/9;
-    border: 2px solid white;
+    border: 1px solid #4e4749;
+    border-radius: 16px;
 }
 
 #video figcaption{
-    color: white;
-    text-align: center;
-    margin-top: 1.5rem;
-    font-size: 30px;
+    display: block;
+    margin: 1rem 0 0;
+    font-size: 16px;
     font-weight: 400;
+    color: #b8aeb0;
+    text-align: center;
+    
 }
-
+/* ------------------- */
+/* Media States */
 @media screen and (min-width: 60em){
     figure {
         display: grid; 
@@ -169,7 +240,16 @@ img {
 
     #lit div {
         max-width: 100%;
-        columns: 20rem;
+        columns: 3;
+        column-gap: 2rem;
+    }
+
+    .about-row{
+        flex-direction: row;
+    }
+
+    .about-row > section{
+        flex: 1;
     }
 }
 
@@ -197,31 +277,50 @@ img {
         display:block;
     }
 }
-
+/* ------------------- */
 /* Contact Form */
 #contact{
-    border: 2px solid white;
+    max-width: 70rem;
+    margin: 2rem auto;
+    padding: 2.5rem;
+    box-sizing: border-box;
+    background-color: #353032;
+    border-radius: 20px;
     color: white; 
-    padding: 1rem;
-    margin: 1rem 0;
+}
 
+#contact h2{
+    margin: 0 0 2rem;
 }
 
 #contact form {
     max-width: 40rem;
-    margin: 0 auto;
 }
 
 #contact fieldset {
-    background-color: #353032;
-    border: 1px solid white;
-    padding: 1rem;
+    border: none;
+    background: none;
+    margin: 0;
+    padding: 0;
     min-width: 0;
+}
+
+#contact legend{
+    padding: 0;
+    margin-bottom: 1rem;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+#contact p{
+    margin: 0 0 1.25rem;
 }
 
 #contact label {
     display: block;
-    margin-bottom: 0.5rem;
+    margin-bottom: 0.4rem;
+    font-size: 14px;
+    color: #b8aeb0;
 }
 
 #contact input[type="text"],
@@ -229,46 +328,99 @@ img {
 #contact input[type="tel"],
 #contact textarea{
     width: 100%;
-    padding: 0.75rem;
+    padding: 0.8rem 1rem;
     box-sizing: border-box;
     font: inherit;
+    font-size: 16px;
+    color: white;
+    background-color: #403a3c;
+    border: 1px solid #4e4749;
+    border-radius: 10px;
+    transition: border-color 0.2s, box-shadow 0.2s;
 }
 
+#contact input::placeholder,
+#contact textarea::placeholder{
+    color: #b8aeb0;
+}
+
+#contact input::focus,
+#contact textarea::focus{
+    outline: none;
+    border-color: white;
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.15);
+}
+
+
 #contact textarea{
+    min-height: 140px;
     resize: vertical;
+}
+
+#contact fieldset fieldset legend{
+    font-size: 14px;
+    font-weight: 400;
+    color: #B8aeb0;
+    margin-bottom: 0.6rem;
 }
 
 #contact ul{
     list-style: none;
+    display: flex;
+    gap: 1.75rem;
+    margin: 0;
     padding: 0;
 }
 
 #contact li{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
     margin-bottom: 0.5rem;
 }
 
 #contact li label{
     display: inline;
+    margin: 0;
+    font-size: 16px;
+    color: white;
+}
+
+#contact input[type="radio"]{
+    accent-color: white;
+    width: 18px;
+    height: 18px;
+    margin: 0;
 }
 
 #contact button {
-    background-color: white;
-    color: #1f1c1d;
-    border: none;
-    padding: 0.75rem 2rem;
-    margin-top: 1rem;
+    margin-top: 1.5rem;
+    padding: 0.85rem 2rem;
     font: inherit;
-    font-weight: bold;
+    font-size: 16px;
+    font-weight: 600;
+    color: #1f1c1d;
+    background-color: white;
+    border: none;
+    border-radius: 999px;
     cursor: pointer;
+    transition: transform 0.15s, opacity 0.2s;
 }
 
+#contact button:hover{
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+/* ------------------- */
 /* Thank you page */
 #thanks{
-    border: 2px solid white;
+    border-radius: 20px;
+    background-color: #353032;
     color: white;
     text-align: center;
     padding: 2rem;
-    margin: 1rem;
+    max-width: 70rem;
+    margin: 2rem auto;
 }
 
 #thanks a{
