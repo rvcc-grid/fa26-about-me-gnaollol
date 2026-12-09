@@ -27,7 +27,9 @@ https://rvcc-grid.github.io/fa26-about-me-gnaollol/
 
 # Sources
 
-* Everything here was made by me!
+(https://embed-googlemap.com/)
+(https://developers.google.com/maps/documentation/embed/embedding-map)
+(https://developers.google.com/maps/documentation/embed/get-started)
 
 # License
 

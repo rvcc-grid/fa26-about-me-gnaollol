@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Me</title>
-    <link rel="icon"type="image/x-icon" href="images/GL.svg">
+    <link rel="icon" type="image/svg+xml" href="images/GL.svg">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
     <link rel="stylesheet" href="css/nav.css">
@@ -15,7 +15,7 @@
     <header>
         <nav class="navbar">
             <div class="logo">
-                <img src="images/GL.svg" alt="Picture of bird origami">
+                <img src="images/GL.svg" alt="GL monogram logo">
                 <h1>Web Development I</h1>
             </div>
             <div class="navbar-links">
@@ -28,129 +28,175 @@
             </div>
         </nav>
     </header>
+
     <main>
+        <!-- Hero Section: Shows profile pic, name & location -->
         <section id="hero">
-            <!-- Hero Section: Shows profile pic, name & location-->
-            <img src="images/hero-pic.jpg" alt="Avatar picture of me!">
-
+            <img src="images/hero-pic.jpg" alt="Photo of Gian">
             <div>
-                <h1> Gian Lardizabal</h1>
-                <p> Somerset, New Jersey </p>
-
+                <h1>Gian Lardizabal</h1>
+                <p>Somerset, New Jersey</p>
             </div>
-            <!-- End of hero section-->
         </section>
+
         <div class="about-row">
+            <!-- About Section -->
             <section id="bio">
-                <!-- About Section: Shows more information about me -->
-                <div>
-                    <h2> About Me </h2>
-                    <ul>
-                        <li> Hi, I'm Gian, a <span style="font-weight:600">sophomore</span> at Raritan Valley Community College studying Computer Science.
-                        </li>
-                        <li> I have experience working with <span style="font-weight: 600">Python, JavaScript, HTML/CSS, Swift, and SQL</span>. </li>
-                        <li> I enjoy working on designing full-stack applications, but prefer to dabble in the front end. </li>
-                        <li> I am always <span style="font-weight: 600">eager to learn</span> new technologies, improve my skills, and connect with like-minded individuals.</li>
-                    </ul>
-                </div>
+                <h2>About Me</h2>
+                <ul>
+                    <li>Hi, I'm Gian, a <strong>sophomore</strong> at Raritan Valley Community College studying
+                        Computer Science.</li>
+                    <li>I have experience working with <strong>Python, JavaScript, HTML/CSS, Swift, and SQL</strong>.
+                    </li>
+                    <li>I enjoy designing full-stack applications, but prefer to dabble in the front end.</li>
+                    <li>I am always <strong>eager to learn</strong> new technologies, improve my skills, and connect
+                        with like-minded individuals.</li>
+                </ul>
             </section>
 
+            <!-- Hobbies Section -->
             <section id="hobbies">
-                <div class="flex-container">
-                    <h2> Hobbies </h2>
-                    <ul>
-                        <li> Building LEGO is one of my favorite hobbies, as it allows me to express my creativity in building intricate models.</li>
-                        <li> Cooking is also a dear friend of mine since I love experimenting with new recipes, and stumbling on something great. </li>
-                        <li> I love learning new things and exploring different interests. Recently, I've been interested in machine learning and how different components work together to create a reliable, and efficient RAG system. </li>
-                    </ul>
-                </div>
+                <h2>Hobbies</h2>
+                <ul>
+                    <li>Building LEGO is one of my favorite hobbies, as it allows me to express my creativity in
+                        building intricate models.</li>
+                    <li>Cooking is also a dear friend of mine since I love experimenting with new recipes and
+                        stumbling on something great.</li>
+                    <li>I love learning new things and exploring different interests. Recently, I've been interested
+                        in machine learning and how different components work together to create a reliable and
+                        efficient RAG system.</li>
+                </ul>
             </section>
         </div>
+
+        <!-- Gallery -->
         <section id="images">
-            <h2> Photo Gallery </h2>
-            <hr>
+            <h2>Photo Gallery</h2>
             <figure>
                 <img src="images/warthog-640w.jpg" alt="Lego A-10 on a shelf angling down (attack mode)">
-                <figcaption>Lego A-10 Warthog </figcaption>
-                <figcaption> Figure 1: On display in attack mode. </figcaption>
+                <figcaption>
+                    Lego A-10 Warthog
+                    <span>Figure 1: On display in attack mode</span>
+                </figcaption>
             </figure>
-            <hr>
             <figure>
-                <img src="images/chinook-640w.jpg" alt="A built Lego 160th Soar Chinook on a table">
-                <figcaption>Lego CH-47 Chinook</figcaption>
-                <figcaption>Figure 2: 160th SOAR Chinook</figcaption>
+                <img src="images/chinook-640w.jpg" alt="A built Lego 160th SOAR Chinook on a table">
+                <figcaption>
+                    Lego CH-47 Chinook
+                    <span>Figure 2: 160th SOAR Chinook</span>
+                </figcaption>
             </figure>
-            <hr>
             <figure>
                 <img src="images/lego-shelf-640w.jpg" alt="Low angle photo of two shelves containing Lego">
-                <figcaption>Lego Shelf</figcaption>
-                <figcaption>Figure 3: Two shelves full of LEGO</figcaption>
+                <figcaption>
+                    Lego Shelf
+                    <span>Figure 3: Two shelves full of LEGO</span>
+                </figcaption>
             </figure>
         </section>
+
+        <!-- Blog -->
         <article id="lit">
-            <h2> An Excerpt From Frankenstein </h2>
-                <div>
-                    <p>The moon had disappeared from the night, and again, with a lessened form, showed itself,
-                        while I still remained in the forest. My sensations had by this time become distinct,
-                        and my mind received every day additional ideas. My eyes became accustomed to the
-                        light and to perceive objects in their right forms; I distinguished the insect
-                        from the herb, and by degrees, one herb from another.</p>
+            <h2>Blog</h2>
+            <p class="meta">Embedding Google Maps with an iframe</p>
 
-                    <p>The summer months passed while I was thus engaged, heart and soul, in one pursuit.
-                        It was a most beautiful season; never did the fields bestow a more plentiful
-                        harvest or the vines yield a more luxuriant vintage, but my eyes were insensible
-                        to the charms of nature. And the same feelings which made me neglect the scenes
-                        around me caused me also to forget those friends who were so many miles absent.</p>
+            <div class="blog-text">
+                <p>Embedding a static Google Map using an iframe was simple to implement, yet helpful in improving the
+                    overall experience of a website. Google Maps embeds are generally used to allow visitors to see the
+                    address or physical location of a business. For example, a user who is browsing your website,
+                    hoping to find where you are located to purchase something, is not going to appreciate it when your
+                    address is difficult to find or not even there. Embedding a Google Map removes this friction between
+                    the user and the website by making important information more accessible. Instead of having to open
+                    another tab and manually search for the business, users can conveniently find its location directly
+                    on the website.</p>
 
-                    <p>We passed a few sad hours until eleven o'clock, when the trial was to commence.
-                        My father and the rest of the family being obliged to attend as witnesses,
-                        I accompanied them to the court. During the whole of this wretched mockery of
-                        justice I suffered living torture. It was to be decided whether the result of
-                        my curiosity and lawless devices would cause the death of two of my fellow beings.</p>
+                <p>Another benefit of implementing this feature is that businesses can provide customers with important
+                    information in one place. Businesses can create a contact section that includes their address,
+                    phone number, business hours, directions, and an embedded Google Map. Depending on the information
+                    available through Google Maps, customers may also be able to access reviews and additional details
+                    about the business. This is especially helpful for smaller businesses that are trying to attract new
+                    customers. Providing this information makes the website feel more professional, reliable, and
+                    convenient to use.</p>
+
+                <p>Not only does embedding a Google Map allow customers to see where a business is located, but it also
+                    allows them to explore what is around the area. For example, a customer might want to walk around
+                    after visiting your business. They could explore nearby restaurants, parks, shopping centers, or
+                    other businesses without initially having to leave your website. Another example would be a
+                    customer who is unfamiliar with the area and wants to find nearby parking or public transportation.
+                    Having a map readily available could help customers better plan their visit and avoid unnecessary
+                    confusion.</p>
+
+                <p>From a web development perspective, another advantage of using an iframe is how simple it is to
+                    implement. Developers do not necessarily need extensive programming knowledge or experience with
+                    JavaScript to embed a Google Map. They can simply find the desired location on Google Maps, copy the
+                    provided HTML embed code, and insert it into their website. Developers can also adjust the width and
+                    height of the iframe to better fit the overall design of their website. Making the map responsive is
+                    also important because many customers browse websites using their mobile devices. A map that fits
+                    different screen sizes can contribute to a better user experience.</p>
+
+                <p>A great part about this implementation is that the standard Google Maps sharing and embedding
+                    feature is free to use and does not require an API key. There are also more advanced versions that
+                    use an API key, which allow developers to implement additional features and customization.</p>
+
+                <p>Overall, embedding a Google Map is a great example of how a relatively simple web development
+                    technique can significantly improve a website's usability. Although it does not require much effort
+                    to implement, it provides several benefits to both businesses and their customers. It improves
+                    convenience, reduces unnecessary navigation, and creates a more frictionless experience for anyone
+                    interested in visiting a physical location.</p>
+            </div>
+
+            <div class="blog-map">
+                <h3>Maps Embed</h3>
+                <div class="map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d254347.16975084413!2d-74.14431172414585!3d40.697284634785625!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY!5e1!3m2!1sen!2sus!4v1796788180537!5m2!1sen!2sus"
+                        title="Google Map of the New York area" allowfullscreen loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
             </div>
         </article>
+
+        <!-- Video -->
         <section id="video">
-            
+            <h2>Video</h2>
             <figure>
-                <h2> Video </h2>
                 <iframe src="https://www.youtube.com/embed/6qPGTAeSwjs?si=HMOMcphROFac-kTv" title="YouTube video player"
-                    frameborder="0"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                     referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                <figcaption> Video showcase of midterm website! </figcaption>
+                <figcaption>Video showcase of my midterm website!</figcaption>
             </figure>
         </section>
+
+        <!-- Contact -->
         <section id="contact">
-            <h2> Contact</h2>
+            <h2>Contact</h2>
             <form action="https://api.web3forms.com/submit" method="post">
                 <input type="hidden" name="access_key" value="67c7987c-c521-48f6-aa23-9a31e0e58323">
                 <input type="hidden" name="subject" value="New message from my About Me page">
                 <input type="hidden" name="redirect"
                     value="https://rvcc-grid.github.io/fa26-about-me-gnaollol/thanks.html">
                 <fieldset>
-                    <legend> Contact Form </legend>
+                    <legend>Contact Form</legend>
                     <p>
-                        <label for="name"> Name: </label>
-                        <input type="text" id="name" name="name" required>
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required>
                     </p>
-
                     <p>
-                        <label for="email"> Email: </label>
-                        <input type="email" id="email" name="email" required>
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required>
                     </p>
-
                     <p>
-                        <label for="phone"> Phone: </label>
-                        <input type="tel" id="phone" name="phone">
+                        <label for="phone">Phone (optional)</label>
+                        <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567">
                     </p>
-
                     <p>
-                        <label for="message"> Message: </label>
-                        <textarea id="message" name="message" rows="4" required></textarea>
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Write your message…"
+                            required></textarea>
                     </p>
 
                     <fieldset>
-                        <Legend> Would you like a follow up? </Legend>
+                        <legend>Would you like a follow up?</legend>
                         <ul>
                             <li>
                                 <input type="radio" id="followup-yes" name="followup" value="yes">
@@ -163,12 +209,15 @@
                         </ul>
                     </fieldset>
                     <div data-class="h-captcha" data-captcha="true"></div>
-                    <button type="submit">Submit</button>
+                    <button type="submit">Send Message</button>
                 </fieldset>
             </form>
         </section>
     </main>
-    <footer> ©2026 Gian Lardizabal | <a href="https://github.com/gnaollol" target="_blank" rel="noopener noreferrer">GitHub</a> </footer>
+
+    <footer>
+        ©2026 Gian Lardizabal | <a href="https://github.com/gnaollol" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </footer>
 
     <script src="https://web3forms.com/client/script.js" async defer></script>
 </body>

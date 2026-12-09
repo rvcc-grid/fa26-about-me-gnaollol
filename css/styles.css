@@ -1,318 +1,253 @@
 body {
+    margin: 0;
+    padding: 0 1rem;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
     background-color: #1f1c1d;
+    color: white;
 }
 
-h1{
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+h1 {
     text-align: center;
-    color:white;
+    color: white;
 }
 
 h2 {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
-    text-align: left;
+    margin: 0 0 2rem;
     font-size: 30px;
+    text-align: left;
     color: white;
-    margin: 2rem;
 }
 
-footer {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
-    text-align: center;
-    font-weight: 500;
+#hero,
+.about-row > section,
+#images,
+#lit,
+#video,
+#contact,
+#thanks {
+    background-color: #353032;
     border-radius: 20px;
-    background-color:#1f1c1d;
-    color: white;
-    border-top: 1px solid #4e4749;
-    margin-top: 3rem;
-    padding: 2rem 1rem;
+    padding: 2.5rem;
+    box-sizing: border-box;
+}
+
+#hero,
+.about-row,
+#images,
+#lit,
+#video,
+#contact,
+#thanks {
+    max-width: 70rem;
+    margin: 2rem auto;
 }
 
 /* ------------------- */
-/* 1: Hero Section */
+/* Hero               */
 #hero {
-    background-color: #353032;
-    color: white;
-    text-align:center;
-    font-weight: bolder;
-    padding: 10px;
-    border-radius: 20px;
-    margin: 2rem auto;
-    max-width: 70rem;
-    box-sizing: border-box;
+    text-align: center;
 }
 
 #hero img {
-    width:150px;
+    display: block;
+    width: 150px;
     height: 150px;
-    
+    margin: 0 auto;
+    border-radius: 50%;
+    object-fit: cover;
 }
 
-#hero p{
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
-    font-weight: 300;
-    font-size: 15px;
-    color: white;
-    text-align: center;
+#hero h1 {
+    margin: 1.25rem 0 0.25rem;
+    font-size: 36px;
+}
+
+#hero p {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 400;
+    color: #b8aeb0;
 }
 
 /* ------------------- */
-/* 2: About Me Section */
-.about-row{
+/* About, Hobbies  */
+.about-row {
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
-    margin: 2rem auto;
-    max-width: 70rem;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
-    font-weight: 200;
-    font-size: 25px;
-    color: white;
-    text-align: left;
-    box-sizing: border-box;
+    font-size: 19px;
+    font-weight: 300;
 }
 
-
-.about-row > section{
+.about-row > section {
     flex: 1;
-    padding: 1rem;
-    border-radius: 20px;
-    background-color: #353032;
     margin: 0;
-    padding: 2.5rem;
-
 }
 
-.about-row ul{
+.about-row h2 {
+    margin-bottom: 1.5rem;
+}
+
+.about-row ul {
     margin: 0;
     padding-left: 1.25rem;
 }
 
-.about-row li{
+.about-row li {
     line-height: 1.6;
     margin-bottom: 1rem;
     padding-left: 0.4rem;
 }
 
-.about-row li:last-child{
+.about-row li:last-child {
     margin-bottom: 0;
 }
 
-.flex-container {
-    max-width: none;
+.about-row strong {
+    font-weight: 600;
 }
+
 /* ------------------- */
-/* Images */
+/* Gallery             */
 #images {
-    border-radius: 20px;
-    margin: 2rem auto;
-    max-width: 70rem;
-    background-color: #353032;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    gap: 1.5rem;
+}
+
+#images h2 {
+    grid-column: 1 / -1;     
+    margin: 0;
 }
 
 #images figure {
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
-    display: block;
-    margin: 1rem;
+    margin: 0;
     border-radius: 16px;
-    overflow:hidden;
-    background-color: #403A3C;
-    
-}
-
-#images figure:hover{
-    transform: translateY(-4px);
-    box-shadow: 0 12px 24px rgba(0,0,0,0.35);
+    overflow: hidden;
+    background-color: #403a3c;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 #images img {
     display: block;
     width: 100%;
-    margin: 0;
+    aspect-ratio: 4 / 3;
     object-fit: cover;
-    max-width:100%;
     transition: transform 0.4s ease;
 }
 
-#images figcaption{
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
-    display: block;
-    margin: 0;
+#images figure:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
+}
+
+#images figure:hover img {
+    transform: scale(1.05);
+}
+
+#images figcaption {
     padding: 18px 20px;
     font-size: 18px;
     font-weight: 500;
-    color: white;
     text-align: left;
 }
+
+#images figcaption span {
+    display: block;
+    margin-top: 4px;
+    font-size: 14px;
+    font-weight: 400;
+    color: #b8aeb0;
+}
+
 /* ------------------- */
-/* Lit */
-#lit {
-    border-radius: 20px;
-    background-color: #353032;
-    max-width: 70rem;
-    margin: 2rem auto;
-    padding: 2.5rem;
-    box-sizing: border-box;
-    color: white;
-}
-
-#lit div {
-    padding: 0;
-    max-width: none;
-    margin: 0;
-}
-
-#lit .meta{
-    margin: 0.5rem 0 2rem;
-    font-size: 15px;
-    color: #B8aeb0;
-}
-
+/*  Blog               */
 #lit h2 {
     margin: 0;
-    font-size: 30px;
 }
 
-#lit div p{
+#lit .meta {
+    margin: 0.5rem 0 2rem;
+    font-size: 15px;
+    color: #b8aeb0;
+}
+
+#lit .blog-text p {
     margin: 0 0 1.25rem;
     font-size: 18px;
     font-weight: 300;
     line-height: 1.7;
-    break-inside: avoid;
-}
-/* ------------------- */
-/* Video */
-#video{
-    max-width: 70rem;
-    margin: 2rem auto;
-    padding: 2.5rem;
-    box-sizing: border-box;
-    background-color: #353032;
-    border-radius: 20px;
-    color: white;
+    break-inside: avoid;    
 }
 
-#video figure{
-    display: block;
-    margin: 0;
-    padding: 0;
+#lit .blog-map {
+    margin-top: 1rem;
+    padding-top: 2rem;
+    border-top: 1px solid #4e4749;
 }
 
-#video h2{
-    margin: 0 0 2rem;
+#lit .blog-map h3 {
+    margin: 0 0 1rem;
+    font-size: 22px;
 }
 
-#video iframe{
+#lit .map {
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid #4e4749;
+}
+
+#lit .map iframe {
     display: block;
     width: 100%;
     height: auto;
-    aspect-ratio: 16/9;
+    aspect-ratio: 16 / 9;
+    border: 0;
+}
+
+/* ------------------- */
+/* Video               */
+#video figure {
+    margin: 0;
+}
+
+#video iframe {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
     border: 1px solid #4e4749;
     border-radius: 16px;
 }
 
-#video figcaption{
-    display: block;
-    margin: 1rem 0 0;
+#video figcaption {
+    margin-top: 1rem;
     font-size: 16px;
-    font-weight: 400;
     color: #b8aeb0;
     text-align: center;
-    
 }
+
 /* ------------------- */
-/* Media States */
-@media screen and (min-width: 60em){
-    figure {
-        display: grid; 
-        grid-template-columns: 2fr 1fr;
-        margin: 2rem;
-    }
-
-    figcaption {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        font-size: 2rem;
-        margin-left: 1rem;
-    }
-
-    #lit div {
-        max-width: 100%;
-        columns: 3;
-        column-gap: 2rem;
-    }
-
-    .about-row{
-        flex-direction: row;
-    }
-
-    .about-row > section{
-        flex: 1;
-    }
-}
-
-@media screen and (min-width: 100em){
-    #images {
-        display: grid;
-        grid-template-columns: 1fr 1fr 1fr;
-    }
-
-    figcaption {
-        margin-top: 1.2rem;
-        font-size: 20px;
-    }
-
-    hr {
-        display: none;
-
-    }
-
-    #images h2 {
-        grid-column: 1/-1;
-    }
-
-    figure{
-        display:block;
-    }
-}
-/* ------------------- */
-/* Contact Form */
-#contact{
-    max-width: 70rem;
-    margin: 2rem auto;
-    padding: 2.5rem;
-    box-sizing: border-box;
-    background-color: #353032;
-    border-radius: 20px;
-    color: white; 
-}
-
-#contact h2{
-    margin: 0 0 2rem;
-}
-
+/* Contact             */
 #contact form {
     max-width: 40rem;
 }
 
 #contact fieldset {
     border: none;
-    background: none;
     margin: 0;
     padding: 0;
     min-width: 0;
 }
 
-#contact legend{
+#contact legend {
     padding: 0;
     margin-bottom: 1rem;
     font-size: 18px;
     font-weight: 600;
 }
 
-#contact p{
+#contact p {
     margin: 0 0 1.25rem;
 }
 
@@ -326,7 +261,7 @@ footer {
 #contact input[type="text"],
 #contact input[type="email"],
 #contact input[type="tel"],
-#contact textarea{
+#contact textarea {
     width: 100%;
     padding: 0.8rem 1rem;
     box-sizing: border-box;
@@ -340,31 +275,30 @@ footer {
 }
 
 #contact input::placeholder,
-#contact textarea::placeholder{
+#contact textarea::placeholder {
     color: #b8aeb0;
 }
 
-#contact input::focus,
-#contact textarea::focus{
+#contact input:focus,
+#contact textarea:focus {
     outline: none;
     border-color: white;
     box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.15);
 }
 
-
-#contact textarea{
+#contact textarea {
     min-height: 140px;
     resize: vertical;
 }
 
-#contact fieldset fieldset legend{
+#contact fieldset fieldset legend {
+    margin-bottom: 0.6rem;
     font-size: 14px;
     font-weight: 400;
-    color: #B8aeb0;
-    margin-bottom: 0.6rem;
+    color: #b8aeb0;
 }
 
-#contact ul{
+#contact ul {
     list-style: none;
     display: flex;
     gap: 1.75rem;
@@ -372,21 +306,20 @@ footer {
     padding: 0;
 }
 
-#contact li{
+#contact li {
     display: flex;
     align-items: center;
     gap: 0.5rem;
-    margin-bottom: 0.5rem;
 }
 
-#contact li label{
+#contact li label {
     display: inline;
     margin: 0;
     font-size: 16px;
     color: white;
 }
 
-#contact input[type="radio"]{
+#contact input[type="radio"] {
     accent-color: white;
     width: 18px;
     height: 18px;
@@ -407,23 +340,50 @@ footer {
     transition: transform 0.15s, opacity 0.2s;
 }
 
-#contact button:hover{
+#contact button:hover {
     opacity: 0.9;
     transform: translateY(-1px);
 }
+
 /* ------------------- */
-/* Thank you page */
-#thanks{
-    border-radius: 20px;
-    background-color: #353032;
-    color: white;
+/* Footer              */
+footer {
+    margin: 3rem -1rem 0;    
+    padding: 2rem 1rem;
+    border-top: 1px solid #4e4749;
     text-align: center;
-    padding: 2rem;
-    max-width: 70rem;
-    margin: 2rem auto;
+    font-size: 15px;
+    color: #b8aeb0;
 }
 
-#thanks a{
+footer a {
     color: white;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+/* ------------------- */
+/* Thank you            */
+#thanks {
+    text-align: center;
+}
+
+#thanks a {
+    color: white;
+}
+
+/* ------------------- */
+/* Wider screens       */
+@media screen and (min-width: 60em) {
+    .about-row {
+        flex-direction: row;
+    }
+
+    #lit .blog-text {
+        columns: 3;
+        column-gap: 2rem;
+    }
 }
 
