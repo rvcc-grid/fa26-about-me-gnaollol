@@ -15,6 +15,11 @@ https://rvcc-grid.github.io/fa26-about-me-gnaollol/
 * I also learned how to embed media, like a video on to the website, and then create a contact form, where other users have the ability to contact me with any questions or suggestions!
 * Finally, I learned how to create a nav bar which allows users to easily go to where they need to go!
 
+# Nav Bar
+* The nav bar is fully responsive, meaning that those on a smaller screen see three horizontal lines on top of each other...
+* Users can click this and it'll animate to an X, and it'll also show the sections of my website.
+* Users with big screens will simply see a regular nav bar with no drop down!
+
 # Color Scheme / Logo
 
 * Background: #1f1c1d
