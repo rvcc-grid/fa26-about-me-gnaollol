@@ -1,277 +1,389 @@
 body {
-    font-family: "Outfit",system-ui,sans-serif;
-    background-color: #1f1c1d;
-}
-
-h1{
-    text-align: center;
-    color:white;
-}
-
-footer {
-    font-family: "Outfit",system-ui,sans-serif;
-    text-align: center;
-    padding: 2px;
-    border-radius:8px;
-    background-color:#353032;
-    color: white;
-}
-#hero {
-    
-    background-color: #353032;
-    color: white;
-    text-align:center;
-    font-weight: bolder;
-    font-style: italic;
-    padding: 10px;
-    border-radius: 20px;
-}
-
-#hero img {
-    width:150px;
-    height: 150px;
-    border: 1px solid white;
-    border-radius: 50%;
-    background-color: white;
-    object-fit: cover;
-}
-
-#hobbies{
-    display: flex; 
-    flex-direction: column;
-    align-items: center;
-    font-family: sans-serif;
-    color: white;
-    text-align: center;
-    font-weight: 600;
-    font-size: 50px;
-    margin-bottom: 1rem;
-}
-
-.flex-container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    max-width: 40rem;
-    padding: 0 1rem;
-    font-family: sans-serif;
-    color:white;
-}
-
-#hobbies ul {
     margin: 0;
+    padding: 0 1rem;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+    background-color: #1f1c1d;
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    color: white;
 }
 
 h2 {
-    font-family: "Outfit",system-ui,sans-serif;
-    text-align: center;
+    margin: 0 0 2rem;
     font-size: 30px;
-    color: white;
-    margin: 0.5rem0;
-}
-
-#bio {
-    font-family: sans-serif;
-    font-weight: 300;
-    font-size: 25px;
-    color: white;
     text-align: left;
-}
-
-img {
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-#hobbies {
-    font-family: sans-serif;
-    font-weight: 300;
-    font-size: 25px;
     color: white;
 }
 
-#images {
-    border: 2px solid rgb(255, 255, 255);
-    margin-bottom: 2rem;
+#hero,
+.about-row > section,
+#images,
+#lit,
+#video,
+#contact,
+#thanks {
+    background-color: #353032;
+    border-radius: 20px;
+    padding: 2.5rem;
+    box-sizing: border-box;
 }
 
-#images figure {
+#hero,
+.about-row,
+#images,
+#lit,
+#video,
+#contact,
+#thanks {
+    max-width: 70rem;
+    margin: 2rem auto;
+}
+
+/* ------------------- */
+/* Hero               */
+#hero {
     text-align: center;
-    font-size: 15px;
-    color: white;
-    font-family: sans-serif;
+}
+
+#hero img {
+    display: block;
+    width: 150px;
+    height: 150px;
+    margin: 0 auto;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+#hero h1 {
+    margin: 1.25rem 0 0.25rem;
+    font-size: 36px;
+}
+
+#hero p {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 400;
+    color: #b8aeb0;
+}
+
+/* ------------------- */
+/* About, Hobbies  */
+.about-row {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    font-size: 19px;
+    font-weight: 300;
+}
+
+.about-row > section {
+    flex: 1;
+    margin: 0;
+}
+
+.about-row h2 {
+    margin-bottom: 1.5rem;
+}
+
+.about-row ul {
+    margin: 0;
+    padding-left: 1.25rem;
+}
+
+.about-row li {
+    line-height: 1.6;
+    margin-bottom: 1rem;
+    padding-left: 0.4rem;
+}
+
+.about-row li:last-child {
+    margin-bottom: 0;
+}
+
+.about-row strong {
     font-weight: 600;
 }
 
+/* ------------------- */
+/* Gallery             */
+#images {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    gap: 1.5rem;
+}
+
+#images h2 {
+    grid-column: 1 / -1;     
+    margin: 0;
+}
+
+#images figure {
+    margin: 0;
+    border-radius: 16px;
+    overflow: hidden;
+    background-color: #403a3c;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
 #images img {
-    max-width:100%;
-}
-#lit {
-    border: 2px solid white;
-}
-
-#lit div {
-    padding: 2rem;
-    max-width: 40rem;
-    margin: 0 auto;
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    transition: transform 0.4s ease;
 }
 
+#images figure:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
+}
+
+#images figure:hover img {
+    transform: scale(1.05);
+}
+
+#images figcaption {
+    padding: 18px 20px;
+    font-size: 18px;
+    font-weight: 500;
+    text-align: left;
+}
+
+#images figcaption span {
+    display: block;
+    margin-top: 4px;
+    font-size: 14px;
+    font-weight: 400;
+    color: #b8aeb0;
+}
+
+/* ------------------- */
+/*  Blog               */
 #lit h2 {
-    font-family:"Outfit",system-ui,sans-serif; 
-    font-size: 30px;
-    color: white;
+    margin: 0;
 }
 
-#lit div p{
-    font-size: 25px;
+#lit .meta {
+    margin: 0.5rem 0 2rem;
+    font-size: 15px;
+    color: #b8aeb0;
+}
+
+#lit .blog-text p {
+    margin: 0 0 1.25rem;
+    font-size: 18px;
     font-weight: 300;
+    line-height: 1.7;
+    break-inside: avoid;    
 }
 
-#video figure{
-    display: block; 
-    max-width: 50rem;
-    margin: 0 auto 2rem auto;
-    padding: 0 1rem;
-    aspect-ratio: auto;
+#lit .blog-map {
+    margin-top: 1rem;
+    padding-top: 2rem;
+    border-top: 1px solid #4e4749;
 }
 
-#video iframe{
+#lit .blog-map h3 {
+    margin: 0 0 1rem;
+    font-size: 22px;
+}
+
+#lit .map {
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid #4e4749;
+}
+
+#lit .map iframe {
     display: block;
     width: 100%;
     height: auto;
-    aspect-ratio: 16/9;
-    border: 2px solid white;
+    aspect-ratio: 16 / 9;
+    border: 0;
 }
 
-#video figcaption{
-    color: white;
+/* ------------------- */
+/* Video               */
+#video figure {
+    margin: 0;
+}
+
+#video iframe {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: 1px solid #4e4749;
+    border-radius: 16px;
+}
+
+#video figcaption {
+    margin-top: 1rem;
+    font-size: 16px;
+    color: #b8aeb0;
     text-align: center;
-    margin-top: 1.5rem;
-    font-size: 30px;
-    font-weight: 400;
 }
 
-@media screen and (min-width: 60em){
-    figure {
-        display: grid; 
-        grid-template-columns: 2fr 1fr;
-        margin: 2rem;
-    }
-
-    figcaption {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        font-size: 2rem;
-        margin-left: 1rem;
-    }
-
-    #lit div {
-        max-width: 100%;
-        columns: 20rem;
-    }
-}
-
-@media screen and (min-width: 100em){
-    #images {
-        display: grid;
-        grid-template-columns: 1fr 1fr 1fr;
-    }
-
-    figcaption {
-        margin-top: 1.2rem;
-        font-size: 20px;
-    }
-
-    hr {
-        display: none;
-
-    }
-
-    #images h2 {
-        grid-column: 1/-1;
-    }
-
-    figure{
-        display:block;
-    }
-}
-
-/* Contact Form */
-#contact{
-    border: 2px solid white;
-    color: white; 
-    padding: 1rem;
-    margin: 1rem 0;
-
-}
-
+/* ------------------- */
+/* Contact             */
 #contact form {
     max-width: 40rem;
-    margin: 0 auto;
 }
 
 #contact fieldset {
-    background-color: #353032;
-    border: 1px solid white;
-    padding: 1rem;
+    border: none;
+    margin: 0;
+    padding: 0;
     min-width: 0;
+}
+
+#contact legend {
+    padding: 0;
+    margin-bottom: 1rem;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+#contact p {
+    margin: 0 0 1.25rem;
 }
 
 #contact label {
     display: block;
-    margin-bottom: 0.5rem;
+    margin-bottom: 0.4rem;
+    font-size: 14px;
+    color: #b8aeb0;
 }
 
 #contact input[type="text"],
 #contact input[type="email"],
 #contact input[type="tel"],
-#contact textarea{
+#contact textarea {
     width: 100%;
-    padding: 0.75rem;
+    padding: 0.8rem 1rem;
     box-sizing: border-box;
     font: inherit;
+    font-size: 16px;
+    color: white;
+    background-color: #403a3c;
+    border: 1px solid #4e4749;
+    border-radius: 10px;
+    transition: border-color 0.2s, box-shadow 0.2s;
 }
 
-#contact textarea{
+#contact input::placeholder,
+#contact textarea::placeholder {
+    color: #b8aeb0;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+    outline: none;
+    border-color: white;
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.15);
+}
+
+#contact textarea {
+    min-height: 140px;
     resize: vertical;
 }
 
-#contact ul{
+#contact fieldset fieldset legend {
+    margin-bottom: 0.6rem;
+    font-size: 14px;
+    font-weight: 400;
+    color: #b8aeb0;
+}
+
+#contact ul {
     list-style: none;
+    display: flex;
+    gap: 1.75rem;
+    margin: 0;
     padding: 0;
 }
 
-#contact li{
-    margin-bottom: 0.5rem;
+#contact li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
 }
 
-#contact li label{
+#contact li label {
     display: inline;
+    margin: 0;
+    font-size: 16px;
+    color: white;
+}
+
+#contact input[type="radio"] {
+    accent-color: white;
+    width: 18px;
+    height: 18px;
+    margin: 0;
 }
 
 #contact button {
-    background-color: white;
-    color: #1f1c1d;
-    border: none;
-    padding: 0.75rem 2rem;
-    margin-top: 1rem;
+    margin-top: 1.5rem;
+    padding: 0.85rem 2rem;
     font: inherit;
-    font-weight: bold;
+    font-size: 16px;
+    font-weight: 600;
+    color: #1f1c1d;
+    background-color: white;
+    border: none;
+    border-radius: 999px;
     cursor: pointer;
+    transition: transform 0.15s, opacity 0.2s;
 }
 
-/* Thank you page */
-#thanks{
-    border: 2px solid white;
-    color: white;
+#contact button:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+/* ------------------- */
+/* Footer              */
+footer {
+    margin: 3rem -1rem 0;    
+    padding: 2rem 1rem;
+    border-top: 1px solid #4e4749;
     text-align: center;
-    padding: 2rem;
-    margin: 1rem;
+    font-size: 15px;
+    color: #b8aeb0;
 }
 
-#thanks a{
+footer a {
     color: white;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+/* ------------------- */
+/* Thank you            */
+#thanks {
+    text-align: center;
+}
+
+#thanks a {
+    color: white;
+}
+
+/* ------------------- */
+/* Wider screens       */
+@media screen and (min-width: 60em) {
+    .about-row {
+        flex-direction: row;
+    }
+
+    #lit .blog-text {
+        columns: 3;
+        column-gap: 2rem;
+    }
 }
 
